@@ -3,7 +3,7 @@ title: Home
 hero_section:
   enable: true
   slides:
-    - title: Synaptic Healthcare and Innovation Ltd
+    - title: "Synaptic Healthcare & Innovation"
       subtitle: Advancing healthcare through research, technology and innovation.
       btn_text: Contact Us
       btn_link: "mailto:Ummkhairi16@gmail.com"
