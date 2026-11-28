@@ -1,99 +1,50 @@
-# Main
+# Main navigation
 main:
+  - name: "Home"
+    weight: 1
+    url: "/"
   - name: "About"
-    weight: 1
-    hasChildren: true
-  - name: "About NWB"
-    weight: 1
-    url: "about-us/"
-    parent: About
-  - name: "The Software Ecosystem"
     weight: 2
-    url: "nwb-software/"
-    parent: About
-  - name: "Team"
+    url: "/about-us/"
+  - name: "Research"
     weight: 3
-    url: "team/"
-    parent: About
-  - name: "Publications"
+    url: "/research/"
+  - name: "Services"
     weight: 4
-    url: "publications/"
-    parent: About
-  - name: "Contact Us"
+    url: "/services/"
+  - name: "Roadmap"
     weight: 5
-    url: "contact-us/"
-    parent: About
-  
-  - name: "Community"
-    weight: 2
-    hasChildren: true
-  - name: "News"
-    weight: 1
-    url: "https://us3.campaign-archive.com/home/?u=eacaccc485a4e5f36034bbdbd&id=a9718ab27f"
-    parent: Community
-  - name: "Events"
-    weight: 2
-    url: "https://neurodatawithoutborders.github.io/nwb_hackathons/"
-    parent: Community
-  - name: "NWB Enhancement Proposals"
-    weight: 3
-    url: "https://github.com/nwb-extensions/nwbep-review/blob/main/README.md"
-    parent: Community
-  - name: "Converting Data to NWB"
-    weight: 4
-    url: "converting-data-to-nwb/"
-    parent: Community  
-  - name: "Grants and Projects"
-    weight: 5
-    url: "grants-and-projects/"
-    parent: Community
-  - name: "Working Groups"
+    url: "/roadmap/"
+  - name: "Contact"
     weight: 6
-    url: "working-groups/"
-    parent: Community
-  - name: "Using NWB"
-    weight: 3
-    url: "https://nwb-overview.readthedocs.io"
-  - name: "Policies"
-    weight: 4
-    url: "policies/"
+    url: "/contact-us/"
 
-# Footer
-### About
+# Footer: company links
 about:
-  - name: "About NWB"  
+  - name: "About Synaptic"
     weight: 1
-    url: "/about-us"
-  - name: "The Software Ecosystem"
+    url: "/about-us/"
+  - name: "Research"
     weight: 2
-    url: "/nwb-software"
-  - name: "Team"
+    url: "/research/"
+  - name: "Services"
     weight: 3
-    url: "/team"
-  - name: "Publications"
+    url: "/services/"
+  - name: "Strategic Roadmap"
     weight: 4
-    url: "/publications"
+    url: "/roadmap/"
   - name: "Contact Us"
     weight: 5
-    url: "/contact-us"
+    url: "/contact-us/"
 
-### Community
+# Footer: contact links
 community:
-  - name: "News"
+  - name: "LinkedIn"
     weight: 1
-    url: "/news"
-  - name: "Events"
+    url: "https://www.linkedin.com/company/147046201/"
+  - name: "Email Us"
     weight: 2
-    url: "/event-cards"
-  - name: "NWB Enhancement Proposals"
+    url: "mailto:Ummkhairi16@gmail.com"
+  - name: "Call Us"
     weight: 3
-    url: "https://github.com/nwb-extensions/nwbep-review/blob/main/README.md"
-  - name: "Converting Data to NWB"
-    weight: 4
-    url: "/converting-data-to-nwb"
-  - name: "Grants and Projects"
-    weight: 5
-    url: "/grants-and-projects"
-  - name: "Working Groups"
-    weight: 6
-    url: "/working-groups"
+    url: "tel:+2349037082731"
