@@ -18,7 +18,7 @@ card_section:
 
 portfolio_section:
   enable: true
-  image: /images/synaptic-research-group.jpg
+  image: /images/SYNAPTIC-RESEARCH-GROUP.jpg2.jpg
   heading: Research. Innovation. Education. Collaboration. Impact.
   paragraph: "Synaptic Healthcare and Innovation Ltd is a Nigerian healthcare research and innovation company connecting scientific research, healthcare technology, digital education and strategic collaboration. Our initial focus includes neuroscience, neuroimaging, clinical research and healthcare data innovation. <br><br> We aim to bridge the gap between research, technology and healthcare practice by generating evidence, supporting locally relevant innovation, strengthening research capacity and fostering sustainable partnerships."
   logos: []
