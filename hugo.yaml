@@ -1,12 +1,14 @@
-baseURL: https://neurodatawithoutborders.github.io/
+baseURL: https://drummulkhairi.github.io/
 languageCode: en
-title: Neurodata Without Borders
+title: "Synaptic Healthcare & Innovation"
 paginate: 6
-# Markup 
+
+# Markup
 markup:
   goldmark:
     renderer:
       unsafe: true
+
 # Modules
 module:
   mounts:

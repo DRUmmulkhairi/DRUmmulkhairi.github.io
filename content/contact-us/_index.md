@@ -1,28 +1,35 @@
 ---
 title: Contact Us
+
 community_section:
   enable: true
-  title: Community
-  content: The Neurodata Without Borders initiative welcomes contributions from
-    the community.
+  title: Contact Synaptic
+  content: >-
+    Synaptic Healthcare and Innovation Ltd is based in Kano, Nigeria. We welcome
+    enquiries about research, training, consultancy and strategic partnerships.
+    <br><br>Please use these channels for general business enquiries only. Do not
+    send patient records or sensitive research-participant information.
   boxes:
-    - image: /images/help.png
-      title: NWB Help Desk
-      content: Visit our online help desk and discussion forum to ask questions
-        related to the Neurodata Without Borders data standard and software.
-      url: "https://github.com/NeurodataWithoutBorders/helpdesk/discussions"
-    - image: /images/slack.png
-      title: NWB Slack Workspace
-      content: Join the open Slack workspace to interact directly with the developers
-        and other users.
-      url: "https://nwb-users.slack.com/join/shared_invite/zt-9bsx3xdj-wtUILLNzM8a0mOV_RywS~Q#/shared-invite/email"
-    - image: /images/contact-github.png
-      title: NWB GitHub
-      content: Contribute to our open source repositories on GitHub.
-      url: "https://github.com/NeurodataWithoutBorders"
     - image: /images/contact-mail.png
-      title: NWB Mailing List
-      content: Sign up for our mailing list to receive periodic email updates on
-        Neurodata Without Borders.
-      url: "https://mailchi.mp/fe2a9bc55a1a/nwb-signup"
+      title: Email Us
+      content: "Ummkhairi16@gmail.com"
+      url: "mailto:Ummkhairi16@gmail.com"
+
+    - image: /images/help.png
+      title: Call Us
+      content: "+234 903 708 2731"
+      url: "tel:+2349037082731"
+
+    - image: /images/community.png
+      title: Connect on LinkedIn
+      content: "Visit the Synaptic company page on LinkedIn."
+      url: "https://www.linkedin.com/company/147046201/"
 ---
+
+Click Commit changes….
+
+Commit directly to the synaptic-update branch and confirm.
+
+When finished, reply CONTACT PAGE SAVED.
+
+

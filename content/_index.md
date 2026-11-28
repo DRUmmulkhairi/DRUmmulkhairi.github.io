@@ -3,79 +3,43 @@ title: Home
 hero_section:
   enable: true
   slides:
-    - title: Synaptic Research Institute.
-      subtitle: Version 2.0 FINAL Now Available
-      btn_text: Read More
-      btn_link: https://github.com/DRUmmulkhairi/DRUmmulkhairi.github.io/edit/main/content/_index.md
+    - title: "Synaptic Healthcare & Innovation"
+      subtitle: Advancing healthcare through research, technology and innovation.
+      btn_text: Contact Us
+      btn_link: "mailto:Ummkhairi16@gmail.com"
+
 banner_section:
-  enable: true
-  title: "**This website is under construction.** Please excuse our appearance as we
-    work to improve the site.
-    
+  enable: false
+  title: ""
 
-For the latest, please go do http://nwb.org.
-
-
-For feedback, file an issue here: https://github.com/https://github.com/DRUmmulkhairi/DRUmmulkhairi.github.io/issues"
 card_section:
-  enable: true
-  cards:
-    - image: /images/SYNAPTIC-RESEARCH-GROUP.jpg2.jpg
-      title: Users & Developers
-      btn_text: Get Started
-      btn_link: "http://nwb-overview.readthedocs.io/"
-    - image: /images/question_mark.png
-      title: Questions About NWB?
-      btn_text: Ask Our Help Desk
-      btn_link: "https://github.com/NeurodataWithoutBorders/helpdesk/discussions"
-    - image: /images/community.png
-      title: Connect with the Community
-      btn_text: Join the Slack
-      btn_link: "https://nwb-users.slack.com/join/shared_invite/zt-9bsx3xdj-wtUILLNzM8a0mOV_RywS~Q#/shared-invite/email"
-    - image: /images/mail.png
-      title: Join Our Mailing List
-      btn_text: Sign Up
-      btn_link: "https://mailchi.mp/fe2a9bc55a1a/nwb-signup"
+  enable: false
+  cards: []
+
 portfolio_section:
   enable: true
-  image: /images/ai_img.jpg
-  heading: Neurodata Without Borders
-  paragraph: Neurodata Without Borders (NWB) is a data standard for
-    neurophysiology, providing neuroscientists with a common standard to share,
-    archive, use, and build analysis tools for neurophysiology data. NWB is
-    designed to store a variety of neurophysiology data, including data from
-    intracellular and extracellular electrophysiology experiments, data from
-    optical physiology experiments, and tracking and stimulus data. <br><br> The
-    <a href='/team'>NWB team</a> consists of neuroscientists and software developers
-    who recognize that adoption of a unified data format is an important step
-    toward breaking down the barriers to data sharing in neuroscience
-  logos:
-    - logo: /images/portfolio-logo.png
-    - logo: /images/incf.png
+  image: /images/SYNAPTIC-RESEARCH-GROUP.jpg2.jpg
+  heading: Research. Innovation. Education. Collaboration. Impact.
+  paragraph: "Synaptic Healthcare and Innovation Ltd is a Nigerian healthcare research and innovation company connecting scientific research, healthcare technology, digital education and strategic collaboration. Our initial focus includes neuroscience, neuroimaging, clinical research and healthcare data innovation. <br><br> We aim to bridge the gap between research, technology and healthcare practice by generating evidence, supporting locally relevant innovation, strengthening research capacity and fostering sustainable partnerships."
+  logos: []
+
+video_section:
+  enable: false
+  title: ""
+  video_id: ""
+
 news_section:
-  enable: true
-  btn_text: See All New
-  btn_link: /news
+  enable: false
+  btn_text: ""
+  btn_link: ""
+
 sponsers_section:
-  enable: true
-  logos:
-    - image: /images/sponsor-allen-institute.png
-      link: "https://alleninstitute.org/"
-    - image: /images/sponsor-hhmi.png
-      link: "https://www.hhmi.org/"
-    - image: /images/sponsor-kavli.png
-      link: "https://www.kavlifoundation.org/"
-    - image: /images/sponsor-lbnl.png
-      link: "https://www.lbl.gov/"
-    - image: /images/sponsor-mathworks.png
-      link: "https://www.mathworks.com/"
-    - image: /images/sponsor-simons-foundation.png
-      link: "https://www.simonsfoundation.org/"
-    - image: /images/sponsor-incf.png
-      link: "https://www.incf.org/"
+  enable: false
+  logos: []
+
 cta_section:
   enable: true
-  heading: Join our mailing list to receive news and notices
-  btn_text: Register
-  btn_link: "https://mailchi.mp/fe2a9bc55a1a/nwb-signup"
+  heading: "Based in Kano, Nigeria. For research, training, consultancy and partnership enquiries, contact us."
+  btn_text: Email Synaptic
+  btn_link: "mailto:Ummkhairi16@gmail.com"
 ---
