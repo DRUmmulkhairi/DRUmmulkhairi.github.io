@@ -1,10 +1,10 @@
 # Header
-logo: "/images/SYNAPTIC-RESEARCH-GROUP.jpg2.jpg"
+logo: "/images/logo.png"
 cta:
   enable: true
   text: "Contact Us"
   link: "mailto:Ummkhairi16@gmail.com"
 
 # Footer
-footer_logo: "/images/SYNAPTIC-RESEARCH-GROUP.jpg2.jpg"
+footer_logo: "/images/logo.png"
 copyright_text: "© Synaptic Healthcare and Innovation Ltd. Company Registration No. 9997577. All Rights Reserved."
